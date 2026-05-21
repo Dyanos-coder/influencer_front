@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Background Colors */
+    --color-background: #FEFDF8; /* cream */
+    --color-foreground: #1F2937; /* charcoal */
+    --color-card: #F7F5F0; /* soft-beige */
+    --color-card-foreground: #1F2937; /* charcoal */
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #1F2937; /* charcoal */
+    --color-muted: #F7F5F0; /* soft-beige */
+    --color-muted-foreground: #6B7280; /* warm-gray */
+    
+    /* Border & Input */
+    --color-border: #E5E7EB; /* gray-200 */
+    --color-input: #E5E7EB; /* gray-200 */
+    --color-ring: #D97706; /* amber-600 */
+    
+    /* Primary Colors */
+    --color-primary: #D97706; /* amber-600 */
+    --color-primary-foreground: #FFFFFF; /* white */
+    
+    /* Secondary Colors */
+    --color-secondary: #0F766E; /* teal-700 */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    
+    /* Accent Colors */
+    --color-accent: #DC2626; /* red-600 */
+    --color-accent-foreground: #FFFFFF; /* white */
+    
+    /* Status Colors */
+    --color-success: #059669; /* emerald-600 */
+    --color-success-foreground: #FFFFFF; /* white */
+    --color-warning: #D97706; /* amber-600 */
+    --color-warning-foreground: #FFFFFF; /* white */
+    --color-error: #DC2626; /* red-600 */
+    --color-error-foreground: #FFFFFF; /* white */
+    --color-info: #2563EB; /* blue-600 */
+    --color-info-foreground: #FFFFFF; /* white */
+    --color-destructive: #DC2626; /* red-600 */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* Brand Colors */
+    --color-brand-primary: #E8744B; /* terracotta-orange */
+    --color-brand-primary-foreground: #FFFFFF; /* white */
+    --color-brand-secondary: #D4A574; /* golden-sand */
+    --color-brand-secondary-foreground: #1F2937; /* charcoal */
+    --color-brand-accent: #2E8B57; /* sea-green */
+    --color-brand-accent-foreground: #FFFFFF; /* white */
+    
+    /* Text Colors */
+    --color-text-primary: #2D3748; /* deep-charcoal */
+    --color-text-secondary: #718096; /* medium-gray */
+    
+    /* Radius */
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    /* Background Colors */
+    --color-background: #0f172a; /* slate-950 */
+    --color-foreground: #f8fafc; /* slate-50 */
+    --color-card: #1e293b; /* slate-800 */
+    --color-card-foreground: #f8fafc; /* slate-50 */
+    --color-popover: #1e293b; /* slate-800 */
+    --color-popover-foreground: #f8fafc; /* slate-50 */
+    --color-muted: #334155; /* slate-700 */
+    --color-muted-foreground: #94a3b8; /* slate-400 */
+    
+    /* Border & Input */
+    --color-border: #334155; /* slate-700 */
+    --color-input: #334155; /* slate-700 */
+    
+    /* Status Colors */
+    --color-success: #10b981; /* emerald-500 */
+    --color-warning: #f59e0b; /* amber-500 */
+    --color-error: #ef4444; /* red-500 */
+    --color-info: #3b82f6; /* blue-500 */
+    
+    /* Text Colors */
+    --color-text-primary: #f8fafc; /* slate-50 */
+    --color-text-secondary: #cbd5e1; /* slate-300 */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+}
